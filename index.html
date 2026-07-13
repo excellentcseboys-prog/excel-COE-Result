@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Student Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+.marquee{
+    width:100%;
+    overflow:hidden;
+    background:#2d80d3;
+    color:rgb(255, 255, 255);
+    white-space:nowrap;
+    padding:10px 0;
+}
+
+.marquee span{
+    display:inline-block;
+    animation:scroll 12s linear infinite;
+}
+
+@keyframes scroll{
+    0%{
+        transform:translateX(100vw);
+    }
+    100%{
+        transform:translateX(-100%);
+    }
+}
+</style>
+
+<div class="marquee">
+    <span>🎓 Excel Engineering College(Autonomous) NH 544, Salem - Kochi Hwy, Pallakkapalaiyam, B.Komarapalayam, Tamil Nadu 637303 (Student Portal)
+        This is a Result (APR/MAY-2026)--It is an official college result website.
+
+
+    </span>
+</div>
+<div class="header">
+
+    <div id="liveTime"></div>
+</div>
+<script src="script.js"></script>
+<body>
+
+<div class="overlay">
+
+    <h1> STUDENT PORTAL</h1>
+    <p>Welcome Students / Parents</p>
+
+    <div class="login-box">
+
+        <h2>Login</h2>
+
+        <input type="text" id="regno" placeholder="Register Number">
+
+        <input type="date" id="dob">
+
+        <button onclick="login()">Login</button>
+
+        <p class="note">
+          website for – official college portal
+        </p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

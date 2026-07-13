@@ -1,0 +1,110 @@
+body{
+    background:#e40202;
+    font-family:Arial, Helvetica, sans-serif;
+    margin:30px;
+}
+
+.card{
+    width:900px;
+    margin:auto;
+    background:rgb(77, 6, 6);
+    border:1px solid #280909;
+    box-shadow:0 2px 8px rgba(0,0,0,.2);
+    padding:15px;
+}
+
+.notice{
+    background:#d9d9d9;
+    padding:10px;
+    border-radius:6px;
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+.title{
+    background:#e5e5e5;
+    color:#0033cc;
+    font-weight:bold;
+    border:1px solid #999;
+    padding:10px;
+    margin-bottom:10px;
+    font-size:22px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#d8d8d8;
+    border:1px solid #d31010;
+    padding:8px;
+}
+
+td{
+    border:1px solid #999;
+    padding:8px;
+    text-align:center;
+}
+
+.pass{
+    color:green;
+    font-weight:bold;
+}
+
+.fail{
+    color:red;
+    font-weight:bold;
+}
+body{
+    background:#f2f2f2;
+    font-family:Arial, sans-serif;
+}
+
+.result-box{
+    width:900px;
+    margin:40px auto;
+    background:#120ae7;
+    border:1px solid #4a0750;
+    border-radius:8px;
+    box-shadow:0 0 15px rgba(248, 222, 222, 0.25);
+    overflow:hidden;
+}
+
+.title{
+    background:#4e3f7b;
+    color:#0033cc;
+    font-weight:bold;
+    font-size:22px;
+    padding:12px;
+    border-bottom:1px solid #085594;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#d9d9d9;
+    border:1px solid #999;
+    padding:8px;
+    text-align:center;
+}
+
+td{
+    border:1px solid #999;
+    padding:8px;
+    text-align:center;
+}
+
+.pass{
+    color:green;
+    font-weight:bold;
+}
+
+.fail{
+    color:red;
+    font-weight:bold;
+}
